@@ -1,0 +1,20 @@
+[project]
+name = "watersort-pattern"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "wngzwng", email = "wngzwng@outlook.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+watersort-pattern = "watersort_pattern:main"
+
+[build-system]
+requires = ["setuptools>=64.0.0", "wheel"]  # 关键修改
+build-backend = "setuptools.build_meta"     # 关键修改
+
+[tool.setuptools.packages.find]
+where = ["src"]  # 显式指定 src 目录
